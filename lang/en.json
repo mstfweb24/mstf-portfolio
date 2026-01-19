@@ -1,0 +1,108 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "portfolio": "Portfolio",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title1": "Professional",
+    "title2": "Graphic & Web Design",
+    "subtitle": "15+ Years Experience • Komotini, Greece",
+    "btn1": "View My Work",
+    "btn2": "Get in Touch",
+    "scroll": "Scroll"
+  },
+  "services": {
+    "title": "Services",
+    "subtitle": "Complete design solutions for your business",
+    "logo": {
+      "title": "Logo Design",
+      "desc": "Unique and memorable logos that represent your business identity."
+    },
+    "signage": {
+      "title": "Signs & Signage",
+      "desc": "Impressive store signs and vehicle wraps."
+    },
+    "cards": {
+      "title": "Business Cards",
+      "desc": "Professional business cards and complete corporate identity."
+    },
+    "brochures": {
+      "title": "Brochures & Catalogs",
+      "desc": "Attractive brochures and product catalogs for your promotion."
+    },
+    "web": {
+      "title": "Web Design",
+      "desc": "Modern and functional websites that attract customers."
+    },
+    "print": {
+      "title": "Printed Products",
+      "desc": "Personalized gifts, printed apparel and promotional items."
+    }
+  },
+  "portfolio": {
+    "title": "Portfolio",
+    "subtitle": "Selected works from my collection",
+    "filter": {
+      "all": "All",
+      "logo": "Logo",
+      "signage": "Signage",
+      "web": "Web",
+      "print": "Print",
+      "corporate": "Corporate"
+    },
+    "items": {
+      "logo1": "Corporate Logo",
+      "logo1desc": "Logo design",
+      "sign1": "Store Signage",
+      "sign1desc": "Exterior signage",
+      "web1": "Corporate Website",
+      "web1desc": "Web design & development",
+      "card1": "Business Cards",
+      "card1desc": "Offset printing",
+      "corp1": "Corporate Identity",
+      "corp1desc": "Full branding package",
+      "logo2": "Modern Logo",
+      "logo2desc": "Minimalist design",
+      "broch1": "Corporate Brochure",
+      "broch1desc": "Trifold brochure",
+      "vehicle1": "Vehicle Graphics",
+      "vehicle1desc": "Full vehicle wrap",
+      "web2": "E-commerce Site",
+      "web2desc": "Online store"
+    }
+  },
+  "about": {
+    "title": "About Me",
+    "role": "Graphic Designer & Web Designer",
+    "desc": "With over 15 years of experience in graphic design and website development, I offer comprehensive solutions for businesses of all sizes. From my store in the center of Komotini, I serve clients throughout Greece and abroad.",
+    "badge": "Years Experience",
+    "stats": {
+      "years": "Years",
+      "projects": "Projects",
+      "clients": "Clients"
+    },
+    "store": {
+      "title": "MSTF Graphics & Store",
+      "location": "Komotini Center, Greece",
+      "btn": "Visit the Store"
+    }
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Let's work together on your next project",
+    "phone": "Phone",
+    "address": "Address",
+    "addressText": "Komotini Center<br>Rhodope, Greece",
+    "cta": {
+      "title": "Ready to Start?",
+      "desc": "Send me a message and I'll get back to you as soon as possible.",
+      "btn": "Send Message"
+    }
+  },
+  "footer": {
+    "rights": "All rights reserved."
+  }
+}

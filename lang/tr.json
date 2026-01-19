@@ -1,0 +1,108 @@
+{
+  "nav": {
+    "home": "Ana Sayfa",
+    "services": "Hizmetler",
+    "portfolio": "Portfolyo",
+    "about": "Hakkımda",
+    "contact": "İletişim"
+  },
+  "hero": {
+    "title1": "Profesyonel",
+    "title2": "Grafik & Web Tasarım",
+    "subtitle": "15+ Yıl Deneyim • Gümülcine, Yunanistan",
+    "btn1": "Çalışmalarımı İncele",
+    "btn2": "İletişime Geç",
+    "scroll": "Kaydır"
+  },
+  "services": {
+    "title": "Hizmetler",
+    "subtitle": "İşletmeniz için kapsamlı tasarım çözümleri",
+    "logo": {
+      "title": "Logo Tasarımı",
+      "desc": "İşletmenizin kimliğini yansıtan özgün ve akılda kalıcı logolar."
+    },
+    "signage": {
+      "title": "Tabela & Cephe",
+      "desc": "Etkileyici mağaza tabelaları ve araç giydirme."
+    },
+    "cards": {
+      "title": "Kartvizit",
+      "desc": "Profesyonel kartvizitler ve tam kurumsal kimlik."
+    },
+    "brochures": {
+      "title": "Broşür & Katalog",
+      "desc": "Tanıtımınız için çekici broşürler ve ürün katalogları."
+    },
+    "web": {
+      "title": "Web Tasarım",
+      "desc": "Müşteri çeken modern ve işlevsel web siteleri."
+    },
+    "print": {
+      "title": "Baskılı Ürünler",
+      "desc": "Kişiselleştirilmiş hediyeler, baskılı giysiler ve promosyon ürünleri."
+    }
+  },
+  "portfolio": {
+    "title": "Portfolyo",
+    "subtitle": "Koleksiyonumdan seçme çalışmalar",
+    "filter": {
+      "all": "Tümü",
+      "logo": "Logo",
+      "signage": "Tabela",
+      "web": "Web",
+      "print": "Baskı",
+      "corporate": "Kurumsal"
+    },
+    "items": {
+      "logo1": "Kurumsal Logo",
+      "logo1desc": "Logo tasarımı",
+      "sign1": "Mağaza Tabelası",
+      "sign1desc": "Dış cephe tabelası",
+      "web1": "Kurumsal Web Sitesi",
+      "web1desc": "Web tasarım & geliştirme",
+      "card1": "Kartvizitler",
+      "card1desc": "Ofset baskı",
+      "corp1": "Kurumsal Kimlik",
+      "corp1desc": "Tam branding paketi",
+      "logo2": "Modern Logo",
+      "logo2desc": "Minimalist tasarım",
+      "broch1": "Kurumsal Broşür",
+      "broch1desc": "Üç katlı broşür",
+      "vehicle1": "Araç Giydirme",
+      "vehicle1desc": "Tam araç kaplama",
+      "web2": "E-ticaret Sitesi",
+      "web2desc": "Online mağaza"
+    }
+  },
+  "about": {
+    "title": "Hakkımda",
+    "role": "Grafik Tasarımcı & Web Tasarımcı",
+    "desc": "15 yılı aşkın grafik tasarım ve web sitesi geliştirme deneyimim ile her ölçekteki işletmeye kapsamlı çözümler sunuyorum. Gümülcine şehir merkezindeki mağazamdan Yunanistan geneli ve yurtdışındaki müşterilere hizmet veriyorum.",
+    "badge": "Yıl Deneyim",
+    "stats": {
+      "years": "Yıl",
+      "projects": "Proje",
+      "clients": "Müşteri"
+    },
+    "store": {
+      "title": "MSTF Graphics & Store",
+      "location": "Gümülcine Merkez, Yunanistan",
+      "btn": "Mağazayı Ziyaret Et"
+    }
+  },
+  "contact": {
+    "title": "İletişim",
+    "subtitle": "Bir sonraki projeniz için birlikte çalışalım",
+    "phone": "Telefon",
+    "address": "Adres",
+    "addressText": "Gümülcine Merkez<br>Rodop, Yunanistan",
+    "cta": {
+      "title": "Başlamaya Hazır mısınız?",
+      "desc": "Bana mesaj gönderin, en kısa sürede size dönüş yapacağım.",
+      "btn": "Mesaj Gönder"
+    }
+  },
+  "footer": {
+    "rights": "Tüm hakları saklıdır."
+  }
+}

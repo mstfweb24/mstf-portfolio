@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="MSTF Graphics - Profesyonel Grafik & Web Tasarım Hizmetleri. 15+ yıllık deneyim ile logo, tabela, kartvizit, broşür, web tasarım ve baskılı ürünler.">
+    <meta name="keywords" content="grafik tasarım, web tasarım, logo, tabela, kartvizit, Gümülcine, Komotini, Yunanistan">
+    <meta name="author" content="Mustafa Hacıoğlu - MSTF Graphics">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="MSTF Graphics - Profesyonel Grafik & Web Tasarım">
+    <meta property="og:description" content="15+ yıllık deneyim ile profesyonel grafik ve web tasarım hizmetleri">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://mstfgraphics.gr">
+
+    <title>MSTF Graphics | Profesyonel Grafik & Web Tasarım</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <a href="#hero" class="logo">
+                <span class="logo-text">MSTF</span>
+                <span class="logo-sub">graphics</span>
+            </a>
+
+            <nav class="nav" id="nav">
+                <ul class="nav-list">
+                    <li><a href="#hero" class="nav-link active" data-i18n="nav.home">Αρχική</a></li>
+                    <li><a href="#services" class="nav-link" data-i18n="nav.services">Υπηρεσίες</a></li>
+                    <li><a href="#portfolio" class="nav-link" data-i18n="nav.portfolio">Portfolio</a></li>
+                    <li><a href="#about" class="nav-link" data-i18n="nav.about">Σχετικά</a></li>
+                    <li><a href="#contact" class="nav-link" data-i18n="nav.contact">Επικοινωνία</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-right">
+                <!-- Language Selector -->
+                <div class="lang-selector">
+                    <button class="lang-btn active" data-lang="el">EL</button>
+                    <button class="lang-btn" data-lang="tr">TR</button>
+                    <button class="lang-btn" data-lang="en">EN</button>
+                    <button class="lang-btn" data-lang="bg">BG</button>
+                </div>
+
+                <!-- Hamburger Menu -->
+                <button class="hamburger" id="hamburger" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1 class="hero-title animate-fade-up">
+                <span data-i18n="hero.title1">Επαγγελματικός</span>
+                <span class="highlight" data-i18n="hero.title2">Γραφικός & Web Design</span>
+            </h1>
+            <p class="hero-subtitle animate-fade-up delay-1" data-i18n="hero.subtitle">
+                15+ χρόνια εμπειρίας • Κομοτηνή, Ελλάδα
+            </p>
+            <div class="hero-buttons animate-fade-up delay-2">
+                <a href="#portfolio" class="btn btn-primary" data-i18n="hero.btn1">Δείτε τη Δουλειά μου</a>
+                <a href="#contact" class="btn btn-outline" data-i18n="hero.btn2">Επικοινωνήστε</a>
+            </div>
+        </div>
+        <a href="#services" class="scroll-indicator">
+            <span data-i18n="hero.scroll">Κύλιση</span>
+            <i class="fas fa-chevron-down"></i>
+        </a>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header animate-fade-up">
+                <h2 class="section-title" data-i18n="services.title">Υπηρεσίες</h2>
+                <p class="section-subtitle" data-i18n="services.subtitle">Ολοκληρωμένες λύσεις σχεδιασμού για την επιχείρησή σας</p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Service 1: Logo -->
+                <div class="service-card animate-fade-up">
+                    <div class="service-icon">
+                        <i class="fas fa-pen-nib"></i>
+                    </div>
+                    <h3 class="service-title" data-i18n="services.logo.title">Σχεδιασμός Logo</h3>
+                    <p class="service-desc" data-i18n="services.logo.desc">Μοναδικά και αξέχαστα λογότυπα που αντιπροσωπεύουν την ταυτότητα της επιχείρησής σας.</p>
+                </div>
+
+                <!-- Service 2: Signage -->
+                <div class="service-card animate-fade-up delay-1">
+                    <div class="service-icon">
+                        <i class="fas fa-store"></i>
+                    </div>
+                    <h3 class="service-title" data-i18n="services.signage.title">Ταμπέλες & Επιγραφές</h3>
+                    <p class="service-desc" data-i18n="services.signage.desc">Εντυπωσιακές ταμπέλες καταστημάτων και επιγραφές οχημάτων.</p>
+                </div>
+
+                <!-- Service 3: Business Cards -->
+                <div class="service-card animate-fade-up delay-2">
+                    <div class="service-icon">
+                        <i class="fas fa-id-card"></i>
+                    </div>
+                    <h3 class="service-title" data-i18n="services.cards.title">Επαγγελματικές Κάρτες</h3>
+                    <p class="service-desc" data-i18n="services.cards.desc">Επαγγελματικές κάρτες και πλήρης εταιρική ταυτότητα.</p>
+                </div>
+
+                <!-- Service 4: Brochures -->
+                <div class="service-card animate-fade-up">
+                    <div class="service-icon">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <h3 class="service-title" data-i18n="services.brochures.title">Φυλλάδια & Καταλόγοι</h3>
+                    <p class="service-desc" data-i18n="services.brochures.desc">Ελκυστικά φυλλάδια και καταλόγοι προϊόντων για την προώθησή σας.</p>
+                </div>
+
+                <!-- Service 5: Web Design -->
+                <div class="service-card animate-fade-up delay-1">
+                    <div class="service-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3 class="service-title" data-i18n="services.web.title">Web Design</h3>
+                    <p class="service-desc" data-i18n="services.web.desc">Σύγχρονες και λειτουργικές ιστοσελίδες που προσελκύουν πελάτες.</p>
+                </div>
+
+                <!-- Service 6: Printed Products -->
+                <div class="service-card animate-fade-up delay-2">
+                    <div class="service-icon">
+                        <i class="fas fa-gift"></i>
+                    </div>
+                    <h3 class="service-title" data-i18n="services.print.title">Εκτυπωμένα Προϊόντα</h3>
+                    <p class="service-desc" data-i18n="services.print.desc">Προσωποποιημένα δώρα, ρούχα με εκτύπωση και διαφημιστικά είδη.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio" id="portfolio">
+        <div class="container">
+            <div class="section-header animate-fade-up">
+                <h2 class="section-title" data-i18n="portfolio.title">Portfolio</h2>
+                <p class="section-subtitle" data-i18n="portfolio.subtitle">Επιλεγμένα έργα από τη συλλογή μου</p>
+            </div>
+
+            <!-- Portfolio Filter -->
+            <div class="portfolio-filter animate-fade-up">
+                <button class="filter-btn active" data-filter="all" data-i18n="portfolio.filter.all">Όλα</button>
+                <button class="filter-btn" data-filter="logo" data-i18n="portfolio.filter.logo">Logo</button>
+                <button class="filter-btn" data-filter="signage" data-i18n="portfolio.filter.signage">Ταμπέλες</button>
+                <button class="filter-btn" data-filter="web" data-i18n="portfolio.filter.web">Web</button>
+                <button class="filter-btn" data-filter="print" data-i18n="portfolio.filter.print">Εκτύπωση</button>
+                <button class="filter-btn" data-filter="corporate" data-i18n="portfolio.filter.corporate">Εταιρική</button>
+            </div>
+
+            <!-- Portfolio Grid -->
+            <div class="portfolio-grid">
+                <!-- Portfolio Item 1 -->
+                <div class="portfolio-item animate-fade-up" data-category="logo">
+                    <div class="portfolio-img">
+                        <img src="https://via.placeholder.com/600x400/DA7200/ffffff?text=Logo+Design+1" alt="Logo Design" loading="lazy">
+                        <div class="portfolio-overlay">
+                            <h4 data-i18n="portfolio.items.logo1">Εταιρικό Logo</h4>
+                            <p data-i18n="portfolio.items.logo1desc">Σχεδιασμός λογοτύπου</p>
+                            <button class="portfolio-zoom" data-src="https://via.placeholder.com/1200x800/DA7200/ffffff?text=Logo+Design+1">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Portfolio Item 2 -->
+                <div class="portfolio-item animate-fade-up delay-1" data-category="signage">
+                    <div class="portfolio-img">
+                        <img src="https://via.placeholder.com/600x400/1a1a1a/DA7200?text=Signage+Design" alt="Signage Design" loading="lazy">
+                        <div class="portfolio-overlay">
+                            <h4 data-i18n="portfolio.items.sign1">Ταμπέλα Καταστήματος</h4>
+                            <p data-i18n="portfolio.items.sign1desc">Εξωτερική επιγραφή</p>
+                            <button class="portfolio-zoom" data-src="https://via.placeholder.com/1200x800/1a1a1a/DA7200?text=Signage+Design">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Portfolio Item 3 -->
+                <div class="portfolio-item animate-fade-up delay-2" data-category="web">
+                    <div class="portfolio-img">
+                        <img src="https://via.placeholder.com/600x400/333333/ffffff?text=Web+Design" alt="Web Design" loading="lazy">
+                        <div class="portfolio-overlay">
+                            <h4 data-i18n="portfolio.items.web1">Εταιρική Ιστοσελίδα</h4>
+                            <p data-i18n="portfolio.items.web1desc">Web design & development</p>
+                            <button class="portfolio-zoom" data-src="https://via.placeholder.com/1200x800/333333/ffffff?text=Web+Design">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Portfolio Item 4 -->
+                <div class="portfolio-item animate-fade-up" data-category="print">
+                    <div class="portfolio-img">
+                        <img src="https://via.placeholder.com/600x400/ff8c00/ffffff?text=Business+Cards" alt="Business Cards" loading="lazy">
+                        <div class="portfolio-overlay">
+                            <h4 data-i18n="portfolio.items.card1">Επαγγελματικές Κάρτες</h4>
+                            <p data-i18n="portfolio.items.card1desc">Εκτύπωση offset</p>
+                            <button class="portfolio-zoom" data-src="https://via.placeholder.com/1200x800/ff8c00/ffffff?text=Business+Cards">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Portfolio Item 5 -->
+                <div class="portfolio-item animate-fade-up delay-1" data-category="corporate">
+                    <div class="portfolio-img">
+                        <img src="https://via.placeholder.com/600x400/DA7200/1a1a1a?text=Corporate+Identity" alt="Corporate Identity" loading="lazy">
+                        <div class="portfolio-overlay">
+                            <h4 data-i18n="portfolio.items.corp1">Εταιρική Ταυτότητα</h4>
+                            <p data-i18n="portfolio.items.corp1desc">Πλήρες πακέτο branding</p>
+                            <button class="portfolio-zoom" data-src="https://via.placeholder.com/1200x800/DA7200/1a1a1a?text=Corporate+Identity">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Portfolio Item 6 -->
+                <div class="portfolio-item animate-fade-up delay-2" data-category="logo">
+                    <div class="portfolio-img">
+                        <img src="https://via.placeholder.com/600x400/1a1a1a/ff8c00?text=Logo+Design+2" alt="Logo Design 2" loading="lazy">
+                        <div class="portfolio-overlay">
+                            <h4 data-i18n="portfolio.items.logo2">Μοντέρνο Logo</h4>
+                            <p data-i18n="portfolio.items.logo2desc">Minimalist design</p>
+                            <button class="portfolio-zoom" data-src="https://via.placeholder.com/1200x800/1a1a1a/ff8c00?text=Logo+Design+2">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Portfolio Item 7 -->
+                <div class="portfolio-item animate-fade-up" data-category="print">
+                    <div class="portfolio-img">
+                        <img src="https://via.placeholder.com/600x400/333333/DA7200?text=Brochure+Design" alt="Brochure Design" loading="lazy">
+                        <div class="portfolio-overlay">
+                            <h4 data-i18n="portfolio.items.broch1">Εταιρικό Φυλλάδιο</h4>
+                            <p data-i18n="portfolio.items.broch1desc">Τριπτύχο φυλλάδιο</p>
+                            <button class="portfolio-zoom" data-src="https://via.placeholder.com/1200x800/333333/DA7200?text=Brochure+Design">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Portfolio Item 8 -->
+                <div class="portfolio-item animate-fade-up delay-1" data-category="signage">
+                    <div class="portfolio-img">
+                        <img src="https://via.placeholder.com/600x400/ff8c00/1a1a1a?text=Vehicle+Wrap" alt="Vehicle Wrap" loading="lazy">
+                        <div class="portfolio-overlay">
+                            <h4 data-i18n="portfolio.items.vehicle1">Γράφημα Οχήματος</h4>
+                            <p data-i18n="portfolio.items.vehicle1desc">Full vehicle wrap</p>
+                            <button class="portfolio-zoom" data-src="https://via.placeholder.com/1200x800/ff8c00/1a1a1a?text=Vehicle+Wrap">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Portfolio Item 9 -->
+                <div class="portfolio-item animate-fade-up delay-2" data-category="web">
+                    <div class="portfolio-img">
+                        <img src="https://via.placeholder.com/600x400/DA7200/333333?text=E-commerce+Site" alt="E-commerce Site" loading="lazy">
+                        <div class="portfolio-overlay">
+                            <h4 data-i18n="portfolio.items.web2">E-commerce Site</h4>
+                            <p data-i18n="portfolio.items.web2desc">Online κατάστημα</p>
+                            <button class="portfolio-zoom" data-src="https://via.placeholder.com/1200x800/DA7200/333333?text=E-commerce+Site">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image animate-fade-right">
+                    <div class="about-img-wrapper">
+                        <img src="https://via.placeholder.com/500x600/1a1a1a/DA7200?text=Mustafa+Hacioglu" alt="Mustafa Hacıoğlu">
+                        <div class="about-badge">
+                            <span class="badge-number">15+</span>
+                            <span class="badge-text" data-i18n="about.badge">Χρόνια Εμπειρίας</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-text animate-fade-left">
+                    <h2 class="section-title" data-i18n="about.title">Σχετικά με Εμένα</h2>
+                    <h3 class="about-name">Mustafa Hacıoğlu</h3>
+                    <p class="about-role" data-i18n="about.role">Γραφίστας & Web Designer</p>
+
+                    <p class="about-desc" data-i18n="about.desc">
+                        Με πάνω από 15 χρόνια εμπειρίας στον χώρο του γραφικού σχεδιασμού και της κατασκευής ιστοσελίδων,
+                        προσφέρω ολοκληρωμένες λύσεις για επιχειρήσεις κάθε μεγέθους. Από το κατάστημά μου στο κέντρο της
+                        Κομοτηνής, εξυπηρετώ πελάτες σε όλη την Ελλάδα και το εξωτερικό.
+                    </p>
+
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <span class="stat-number" data-count="15">0</span>
+                            <span class="stat-plus">+</span>
+                            <span class="stat-label" data-i18n="about.stats.years">Χρόνια</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-count="500">0</span>
+                            <span class="stat-plus">+</span>
+                            <span class="stat-label" data-i18n="about.stats.projects">Έργα</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-count="200">0</span>
+                            <span class="stat-plus">+</span>
+                            <span class="stat-label" data-i18n="about.stats.clients">Πελάτες</span>
+                        </div>
+                    </div>
+
+                    <div class="about-store">
+                        <i class="fas fa-store"></i>
+                        <div>
+                            <strong data-i18n="about.store.title">MSTF Graphics & Store</strong>
+                            <p data-i18n="about.store.location">Κέντρο Κομοτηνής, Ελλάδα</p>
+                        </div>
+                    </div>
+
+                    <a href="https://mstfstore.gr" target="_blank" class="btn btn-primary" data-i18n="about.store.btn">
+                        Επισκεφθείτε το Κατάστημα
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header animate-fade-up">
+                <h2 class="section-title" data-i18n="contact.title">Επικοινωνία</h2>
+                <p class="section-subtitle" data-i18n="contact.subtitle">Ας συνεργαστούμε για το επόμενο project σας</p>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-info animate-fade-up">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>WhatsApp</h4>
+                            <a href="https://wa.me/306912345678" target="_blank">+30 691 234 5678</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4 data-i18n="contact.phone">Τηλέφωνο</h4>
+                            <a href="tel:+302531012345">+30 2531 012345</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Email</h4>
+                            <a href="mailto:info@mstfgraphics.gr">info@mstfgraphics.gr</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-location-dot"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4 data-i18n="contact.address">Διεύθυνση</h4>
+                            <p data-i18n="contact.addressText">Κέντρο Κομοτηνής<br>Ροδόπη, Ελλάδα</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-cta animate-fade-up delay-1">
+                    <div class="cta-box">
+                        <h3 data-i18n="contact.cta.title">Έτοιμοι να Ξεκινήσουμε;</h3>
+                        <p data-i18n="contact.cta.desc">Στείλτε μου μήνυμα και θα επικοινωνήσω μαζί σας το συντομότερο δυνατό.</p>
+                        <a href="https://wa.me/306912345678" target="_blank" class="btn btn-whatsapp">
+                            <i class="fab fa-whatsapp"></i>
+                            <span data-i18n="contact.cta.btn">Στείλτε Μήνυμα</span>
+                        </a>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/mstfgraphics" target="_blank" class="social-link" aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://www.instagram.com/mstfgraphics" target="_blank" class="social-link" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://mstfstore.gr" target="_blank" class="social-link" aria-label="Store">
+                            <i class="fas fa-store"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-text">MSTF</span>
+                    <span class="logo-sub">graphics</span>
+                </div>
+                <p class="footer-text">
+                    &copy; <span id="year"></span> MSTF Graphics.
+                    <span data-i18n="footer.rights">Με επιφύλαξη παντός δικαιώματος.</span>
+                </p>
+                <a href="https://mstfstore.gr" target="_blank" class="footer-link">mstfstore.gr</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" aria-label="Close">
+            <i class="fas fa-times"></i>
+        </button>
+        <div class="lightbox-content">
+            <img src="" alt="Portfolio Image" id="lightbox-img">
+        </div>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript Files -->
+    <script src="js/i18n.js"></script>
+    <script src="js/lightbox.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
